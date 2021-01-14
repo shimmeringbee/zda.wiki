@@ -1,4 +1,4 @@
-# Xiaomi WXKG01LM - MiJia wireless switch (battery, action)
+# Xiaomi WXKG01LM - MiJia wireless switch
 
 * Press/Release:    Report Attribute - OnOff Cluster / OnOff Attribute Bool - Inversed (Off = Pressed)
 * Multiple Presses: Report Attribute - OnOff Cluster / 0x8000 uint8 - Number of Presses 2-4, 5+ presses == 128
